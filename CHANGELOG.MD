@@ -2,6 +2,8 @@ UNRELEASED
 
 
 
+- Modifier für doppelte Anführungszeichen in Template-Textausgaben hinzugefügt - ab Shopversion 3.3.1
+- Versionierung des Shoplogos hinzugefügt - ab Shopversion 3.3.1
 - Kundendaten decodiert ausgeben
 
 1.0.10 [18.08.2026]
