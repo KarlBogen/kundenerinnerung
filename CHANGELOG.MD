@@ -2,6 +2,7 @@ UNRELEASED
 
 
 
+- $_POST-Array kontrollieren
 - Modifier für doppelte Anführungszeichen in Template-Textausgaben hinzugefügt - ab Shopversion 3.3.1
 - Versionierung des Shoplogos hinzugefügt - ab Shopversion 3.3.1
 - Kundendaten decodiert ausgeben
